@@ -153,21 +153,39 @@
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
-  <attributes uuid="e852b361-1213-4fb9-ab6f-87441ab08f81">
-    <name>ВКМ_ПериодДействияДоговора</name>
+  <attributes uuid="7e6e1013-89df-47a3-afe1-fcfca054bb0a">
+    <name>ВКМ_НачалоДействия</name>
     <synonym>
       <key>ru</key>
-      <value>Период действия</value>
+      <value>ВКМ начало действия</value>
     </synonym>
     <type>
-      <types>String</types>
-      <stringQualifiers>
-        <length>10</length>
-      </stringQualifiers>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:StringValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="17205231-2a31-449a-8724-51e2a43141fb">
+    <name>ВКМ_ОкончаниеДействия</name>
+    <synonym>
+      <key>ru</key>
+      <value>ВКМ окончание действия</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
