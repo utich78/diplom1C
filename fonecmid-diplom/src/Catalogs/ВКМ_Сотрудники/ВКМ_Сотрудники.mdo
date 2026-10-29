@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9cc4cb13-5cfe-41c1-b532-0a4cf34d4dd0">
+  <producedTypes>
+    <objectType typeId="36cff0c8-bbdf-476c-b73a-eb10e7e50eeb" valueTypeId="b5663b60-9e2c-4f84-b2e9-3ca9057ccbf6"/>
+    <refType typeId="8aefdad9-29a5-48d7-80c2-34ff726a6818" valueTypeId="976e1152-4042-40b4-97ff-af4c887e1f91"/>
+    <selectionType typeId="d4085608-95b1-460c-a814-6527ed861568" valueTypeId="20253913-2004-4092-998e-a0c404d616f6"/>
+    <listType typeId="c3406d35-d118-4107-a3ce-726c65a9017f" valueTypeId="7fcac671-a2c5-4548-af67-2ccefcf223ca"/>
+    <managerType typeId="335b2e40-b79d-432f-81d1-78cd6fcac7c8" valueTypeId="34745cc2-00ef-401d-a2de-e2caab2210a7"/>
+  </producedTypes>
+  <name>ВКМ_Сотрудники</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сотрудники</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ВКМ_Сотрудники.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.ВКМ_Сотрудники.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Сотрудник</value>
+  </objectPresentation>
+  <hierarchical>true</hierarchical>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="4c69afc3-1515-4ac2-9be2-9ecd05a5bb01">
+      <name>Специалисты</name>
+      <description>Специалисты</description>
+      <code xsi:type="core:StringValue">
+        <value>000000001</value>
+      </code>
+    </items>
+    <items id="98cbcf13-7270-4f9e-90c6-9ce15a9e190b">
+      <name>АдминистративныйПерсонал</name>
+      <description>Административный персонал</description>
+      <code xsi:type="core:StringValue">
+        <value>000000002</value>
+      </code>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultChoiceForm>Catalog.ВКМ_Сотрудники.Form.ФормаВыбора</defaultChoiceForm>
+  <forms uuid="2d44fe2d-35c0-4edb-9b6a-db1b45a125c7">
+    <name>ФормаВыбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма выбора</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3c514f97-3542-4704-9ae8-d9e9ece4801e">
+  <name>ВКМ_УправлениеДоступомСервер</name>
+  <synonym>
+    <key>ru</key>
+    <value>Управление доступом(ВКМ)</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>
