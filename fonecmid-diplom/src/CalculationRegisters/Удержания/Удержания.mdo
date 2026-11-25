@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CalculationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ffe3e0b7-88ed-487b-8d23-4508efb0a38d">
+  <producedTypes>
+    <selectionType typeId="d6ad22da-a873-4da7-a8e5-3a3ef5c90255" valueTypeId="7abf960d-2c73-438d-be6a-dd1a6e9a6e51"/>
+    <listType typeId="6e83ab12-6ff3-4d75-b07e-7ea601f0a07a" valueTypeId="bd12fd91-a75d-41da-a1a7-64b07315cdd1"/>
+    <managerType typeId="6c9928aa-9c07-418a-a408-fd3f39f04de9" valueTypeId="f6fb6a57-95e6-43d3-8146-214db122400a"/>
+    <recordSetType typeId="10dca363-7794-47ad-8d2e-8e85e09a6fb4" valueTypeId="9eb8ab08-3534-404f-b561-377f360c70ea"/>
+    <recordKeyType typeId="90845816-3a5b-4d49-ab30-2dcf0c8405ff" valueTypeId="11b8f4b9-7493-4930-b024-890a34c32d83"/>
+    <recordType typeId="df5df4ea-c982-4c47-a7e6-8cd7d14c240f" valueTypeId="c96e583a-6ec7-4fb4-8721-0bd1c12651fc"/>
+    <recalcsType typeId="6840db5c-cfe6-428d-80fa-e6206f491fd4" valueTypeId="1312f3c8-fa38-466d-bb63-2271c2d3a227"/>
+  </producedTypes>
+  <name>Удержания</name>
+  <synonym>
+    <key>ru</key>
+    <value>Удержания</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <periodicity>Month</periodicity>
+  <basePeriod>true</basePeriod>
+  <chartOfCalculationTypes>ChartOfCalculationTypes.ВКМ_Удержания</chartOfCalculationTypes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="346937fc-6c51-44f2-bb71-85285cd354c0">
+    <name>Результат</name>
+    <synonym>
+      <key>ru</key>
+      <value>Результат</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <attributes uuid="e3a00a4b-420f-49af-b5cc-607f9a9866f6">
+    <name>БазаНДФЛ</name>
+    <synonym>
+      <key>ru</key>
+      <value>База НДФЛ</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </attributes>
+  <dimensions uuid="67da095c-e991-4978-957b-f205ef35db20">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВКМ_Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </dimensions>
+</mdclass:CalculationRegister>

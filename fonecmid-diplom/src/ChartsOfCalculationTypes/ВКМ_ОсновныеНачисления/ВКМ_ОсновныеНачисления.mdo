@@ -45,13 +45,7 @@
         <value>ОКЛ</value>
       </code>
       <displaced>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления.Отпуск</displaced>
-    </items>
-    <items id="0918218f-685e-42cb-affd-43f318e7b1a3">
-      <name>ПроцентОтРабот</name>
-      <description>Процент от работ</description>
-      <code xsi:type="core:StringValue">
-        <value>ПРЦ</value>
-      </code>
+      <leading>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления.Отпуск</leading>
     </items>
     <items id="ce1729a8-0224-4c65-a314-f61eb4525c77">
       <name>Отпуск</name>

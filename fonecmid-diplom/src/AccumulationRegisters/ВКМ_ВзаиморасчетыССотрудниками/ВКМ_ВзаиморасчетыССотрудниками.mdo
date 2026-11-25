@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="15866329-64b5-44da-8e7c-0eaa6d9f5124">
+  <producedTypes>
+    <selectionType typeId="7cc05842-a337-4152-891f-a5a3ae155b8e" valueTypeId="84b3bb56-fe94-42cb-a725-f05e9c5c712b"/>
+    <listType typeId="a7fb6f33-1af9-4eed-8023-29ef62d7d223" valueTypeId="5c4dab1c-b035-4f83-804b-639b8bcf97f9"/>
+    <managerType typeId="326829e6-d8dc-4f79-949d-ec3d26387d69" valueTypeId="266cd7bb-7393-46c0-83e9-78d27be6042d"/>
+    <recordSetType typeId="d044e01f-9161-4102-9117-9454badec13b" valueTypeId="3a4d13ab-4bdf-4018-8c50-08c63d875a18"/>
+    <recordKeyType typeId="273872cd-b52f-447a-a638-b53876f25898" valueTypeId="d52a6646-e1b0-4e13-a7e9-abbfeca9cf42"/>
+    <recordType typeId="559d3513-afd2-422b-a0a0-0a1701490650" valueTypeId="414e02eb-9ee3-4223-8f50-3c12111742de"/>
+  </producedTypes>
+  <name>ВКМ_ВзаиморасчетыССотрудниками</name>
+  <synonym>
+    <key>ru</key>
+    <value>Взаиморасчеты с сотрудниками</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="21a0a141-aa5f-456d-b788-422fe323e628">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="bf359915-8bad-4eb3-b848-f51148b3bcc2">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВКМ_Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>

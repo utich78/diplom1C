@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="022e6fef-db1d-43cd-bfd1-21978f3a64d4">
+  <producedTypes>
+    <objectType typeId="af8a56c6-ad1d-4d1c-a821-974098da90cf" valueTypeId="62ae4679-1982-45b9-b181-28316892e1f2"/>
+    <managerType typeId="8c87ade8-cf0e-495e-b89b-781a0c59af7c" valueTypeId="bf1a760f-0ed1-4003-a58b-f28df932986f"/>
+  </producedTypes>
+  <name>ВКМ_РасчетыССотрудниками</name>
+  <synonym>
+    <key>ru</key>
+    <value>Расчеты с сотрудниками</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.ВКМ_РасчетыССотрудниками.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="5352611a-9489-494d-988c-20e6f0a82d23">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

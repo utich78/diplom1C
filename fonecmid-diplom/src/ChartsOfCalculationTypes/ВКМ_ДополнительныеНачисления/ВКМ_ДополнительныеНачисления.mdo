@@ -36,15 +36,22 @@
   <defaultPresentation>AsDescription</defaultPresentation>
   <editType>InDialog</editType>
   <choiceMode>BothWays</choiceMode>
-  <baseCalculationTypes>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления</baseCalculationTypes>
-  <actionPeriodUse>true</actionPeriodUse>
   <predefined>
-    <items id="f0a4a226-0e60-4b5b-a76d-382a8636580c">
-      <name>Премия</name>
-      <description>Премия</description>
+    <items id="1bc705da-8e05-4c83-8df3-85b443379622">
+      <name>ПроцентОтРабот</name>
+      <description>Процент от работ</description>
       <code xsi:type="core:StringValue">
-        <value>ПРЕМ</value>
+        <value>ПРЦ</value>
       </code>
+      <base>ChartOfCalculationTypes.ВКМ_ДополнительныеНачисления.ПроцентОтРабот</base>
+    </items>
+    <items id="5028713e-7f23-407d-a5fe-d1ba561a05e5">
+      <name>ФиксированнаяПремия</name>
+      <description>Фиксированная премия</description>
+      <code xsi:type="core:StringValue">
+        <value>ПРМ</value>
+      </code>
+      <base>ChartOfCalculationTypes.ВКМ_ДополнительныеНачисления.ФиксированнаяПремия</base>
     </items>
   </predefined>
 </mdclass:ChartOfCalculationTypes>

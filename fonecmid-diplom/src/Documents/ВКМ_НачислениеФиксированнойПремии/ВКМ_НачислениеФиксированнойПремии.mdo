@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0a4769a0-2f7f-48a2-883e-3a7370ddc31a">
+  <producedTypes>
+    <objectType typeId="171042d6-d139-46e3-8a66-7847771f6577" valueTypeId="4665e24d-8080-4338-81f7-611a0239e1b8"/>
+    <refType typeId="4e626ce8-c86c-4b1c-a8d8-824a8e43b63d" valueTypeId="c8d2ed4b-750f-4c95-af06-18c9e02d0689"/>
+    <selectionType typeId="4731cbb8-6b0e-4495-a3b3-675fb7afbda6" valueTypeId="f296ac26-36bc-409d-b7f7-1d12e589d23f"/>
+    <listType typeId="d7e04bd9-0cb4-4464-9b3e-e71f165d89e4" valueTypeId="4b4d6f05-86dc-4c0a-ae82-2d9db29ea2a8"/>
+    <managerType typeId="694b5b14-0944-4b88-a423-6e479bff8c97" valueTypeId="ad2e1fb8-6456-4245-83bb-6d1896caf5a7"/>
+  </producedTypes>
+  <name>ВКМ_НачислениеФиксированнойПремии</name>
+  <synonym>
+    <key>ru</key>
+    <value>Начисление фиксированной премии</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ВКМ_НачислениеФиксированнойПремии.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Начисление фиксированной премии</value>
+  </objectPresentation>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.ВКМ_НачислениеФиксированнойПремии.Form.ФормаДокумента</defaultObjectForm>
+  <realTimePosting>Deny</realTimePosting>
+  <registerRecords>CalculationRegister.ДополнительныеНачисления</registerRecords>
+  <registerRecords>CalculationRegister.Удержания</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <forms uuid="9c4dc03a-3236-4f2a-a11f-62faa6876bba">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <tabularSections uuid="f87b7a1e-48ca-425d-b04c-c9b241dca2ae">
+    <producedTypes>
+      <objectType typeId="dc146646-68d1-438a-a546-5bce082140f1" valueTypeId="d67070b8-61d2-4a67-8706-40023a27f83e"/>
+      <rowType typeId="e0a851a1-81a5-4432-aa65-3c78a5572942" valueTypeId="4061bf09-f3fb-4fd9-8853-f2c2e5ee515e"/>
+    </producedTypes>
+    <name>СписокСотрудников</name>
+    <synonym>
+      <key>ru</key>
+      <value>Список сотрудников</value>
+    </synonym>
+    <attributes uuid="b99c4559-2306-49f6-a0ae-338546ac6f81">
+      <name>Сотрудник</name>
+      <synonym>
+        <key>ru</key>
+        <value>Сотрудник</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ВКМ_Сотрудники</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="e1cc5a28-e4d5-422b-b85a-ede25f2cd027">
+      <name>СуммаПремии</name>
+      <synonym>
+        <key>ru</key>
+        <value>Сумма премии</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+          <scale>2</scale>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+</mdclass:Document>
