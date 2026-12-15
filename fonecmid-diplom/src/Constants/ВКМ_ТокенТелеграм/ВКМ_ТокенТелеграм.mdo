@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="73b1928f-510d-4499-a8fe-b4fae550f1e8">
+  <producedTypes>
+    <managerType typeId="bc3f1e69-f59d-4587-b563-1118ba8c4820" valueTypeId="3558bb03-22b2-4f0b-a570-2804f4833cc9"/>
+    <valueManagerType typeId="c43f33ed-9142-40c1-8d8e-5329f95bbd57" valueTypeId="ea4feb67-e1af-4685-bfe1-bead682b87b4"/>
+    <valueKeyType typeId="1c532d25-49f6-4ae4-b253-ac9642b9ee08" valueTypeId="df267118-b1e5-4e2c-b59d-9ca60c3f4477"/>
+  </producedTypes>
+  <name>ВКМ_ТокенТелеграм</name>
+  <synonym>
+    <key>ru</key>
+    <value>Токен телеграм</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>50</length>
+    </stringQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

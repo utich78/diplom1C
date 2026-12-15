@@ -1,0 +1,4 @@
+$kind: http-request
+url: https://api.telegram.org/bot9137195335:AAEO60qB8xojyUr8J1ze4JNqbC8D-TgeTQw/getMe
+method: GET
+order: 1000

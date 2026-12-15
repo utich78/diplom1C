@@ -80,19 +80,19 @@
     </dataPath>
     <titleLocation>None</titleLocation>
     <items xsi:type="form:FormField">
-      <name>СписокДоговоровДинамическийСписокНомер</name>
-      <id>72</id>
+      <name>СписокДоговоровДинамическийСписокКонтрагент</name>
+      <id>75</id>
       <visible>true</visible>
       <enabled>true</enabled>
       <userVisible>
         <common>true</common>
       </userVisible>
       <dataPath xsi:type="form:DataPath">
-        <segments>СписокДоговоровДинамическийСписок.Номер</segments>
+        <segments>СписокДоговоровДинамическийСписок.Контрагент</segments>
       </dataPath>
       <extendedTooltip>
-        <name>СписокДоговоровДинамическийСписокНомерРасширеннаяПодсказка</name>
-        <id>74</id>
+        <name>СписокДоговоровДинамическийСписокКонтрагентРасширеннаяПодсказка</name>
+        <id>77</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -101,8 +101,8 @@
         </extInfo>
       </extendedTooltip>
       <contextMenu>
-        <name>СписокДоговоровДинамическийСписокНомерКонтекстноеМеню</name>
-        <id>73</id>
+        <name>СписокДоговоровДинамическийСписокКонтрагентКонтекстноеМеню</name>
+        <id>76</id>
         <autoFill>true</autoFill>
       </contextMenu>
       <type>LabelField</type>
@@ -369,30 +369,22 @@
     </edit>
     <extInfo xsi:type="form:DynamicListExtInfo">
       <queryText>ВЫБРАТЬ
+	РеализацияТоваровУслуг.Контрагент КАК Контрагент,
 	РеализацияТоваровУслуг.Договор КАК Договор,
-	РеализацияТоваровУслуг.Ссылка КАК Ссылка,
-	АВТОНОМЕРЗАПИСИ() КАК Номер
-ПОМЕСТИТЬ ВТ_Реализации
+	РеализацияТоваровУслуг.Ссылка КАК Ссылка
 ИЗ
 	Документ.РеализацияТоваровУслуг КАК РеализацияТоваровУслуг
 ГДЕ
 	НЕ РеализацияТоваровУслуг.ПометкаУдаления
-
-ИНДЕКСИРОВАТЬ ПО
-	Договор УНИКАЛЬНО
-;
-
-////////////////////////////////////////////////////////////////////////////////
-ВЫБРАТЬ
-	ВТ.Договор КАК Договор,
-	ВТ.Ссылка КАК Ссылка,
-	ВТ.Номер КАК Номер
-ИЗ
-	ВТ_Реализации КАК ВТ</queryText>
+	И РеализацияТоваровУслуг.Проведен = ИСТИНА</queryText>
       <autoFillAvailableFields>true</autoFillAvailableFields>
       <customQuery>true</customQuery>
       <autoSaveUserSettings>true</autoSaveUserSettings>
       <getInvisibleFieldPresentations>true</getInvisibleFieldPresentations>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>Контрагент</dataPath>
+        <field>Контрагент</field>
+      </fields>
       <fields xsi:type="schema:DataCompositionSchemaDataSetField">
         <dataPath>Договор</dataPath>
         <field>Договор</field>
@@ -400,18 +392,6 @@
       <fields xsi:type="schema:DataCompositionSchemaDataSetField">
         <dataPath>Ссылка</dataPath>
         <field>Ссылка</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>Номер</dataPath>
-        <field>Номер</field>
-        <title>
-          <localValue>
-            <content>
-              <key>ru</key>
-              <value>№</value>
-            </content>
-          </localValue>
-        </title>
       </fields>
     </extInfo>
   </attributes>

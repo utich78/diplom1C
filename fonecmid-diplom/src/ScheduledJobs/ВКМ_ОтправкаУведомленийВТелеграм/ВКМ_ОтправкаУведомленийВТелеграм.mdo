@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="268225f2-9c92-42eb-87dc-f1098d2b42eb">
+  <name>ВКМ_ОтправкаУведомленийВТелеграм</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отправка уведомлений в телеграм</value>
+  </synonym>
+  <methodName>CommonModule.ВКМ_ИнтеграцияСТелеграм.ВКМ_ОтправкаУведомленийВТелеграм</methodName>
+  <use>true</use>
+  <restartCountOnFailure>3</restartCountOnFailure>
+  <restartIntervalOnFailure>10</restartIntervalOnFailure>
+</mdclass:ScheduledJob>

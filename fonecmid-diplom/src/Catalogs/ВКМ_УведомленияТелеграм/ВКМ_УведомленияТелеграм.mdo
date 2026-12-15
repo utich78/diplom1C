@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cc5a72dc-a2be-4237-97ed-137245df99af">
+  <producedTypes>
+    <objectType typeId="8588ce9e-2ad5-467c-9041-06a461cb7fcb" valueTypeId="a8995a20-503d-4edc-bb1d-8bc821e353b5"/>
+    <refType typeId="9f110f47-448e-4e48-87b1-601daa98d0b7" valueTypeId="c7527b01-4e7d-4485-b87e-1a069e26970c"/>
+    <selectionType typeId="72c9e3a1-e31f-40ce-be48-55bd26c5a7e1" valueTypeId="3e96d1dc-62a9-4b2e-956f-7c34512e6597"/>
+    <listType typeId="167cf98d-436f-4d84-aa00-1f964bbbd81c" valueTypeId="86513375-9dc1-4fdf-abfd-760ba4848e02"/>
+    <managerType typeId="f5dd7663-af3e-41af-91e7-6842029d1907" valueTypeId="9e77d148-0824-4fa5-8ce2-f481a27c4e9c"/>
+  </producedTypes>
+  <name>ВКМ_УведомленияТелеграм</name>
+  <synonym>
+    <key>ru</key>
+    <value>Уведомления (Телеграм)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Уведомление</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="5a2c2770-0870-460b-a565-3fe906cd47fd">
+    <name>ВКМ_Текст</name>
+    <synonym>
+      <key>ru</key>
+      <value>ВКМ текст</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

@@ -36,7 +36,7 @@
   <postInPrivilegedMode>true</postInPrivilegedMode>
   <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
   <attributes uuid="577877d1-6760-4dfa-a057-0672f3c8bf6f">
-    <name>ПериодРегистрации</name>
+    <name>ВКМ_ПериодРегистрации</name>
     <synonym>
       <key>ru</key>
       <value>Период регистрации</value>
