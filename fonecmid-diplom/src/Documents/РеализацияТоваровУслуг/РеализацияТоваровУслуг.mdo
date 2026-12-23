@@ -252,6 +252,7 @@
       </type>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
+      <choiceFoldersAndItems>FoldersAndItems</choiceFoldersAndItems>
       <choiceParameters>
         <name>Отбор.ВидНоменклатуры</name>
         <value xsi:type="core:ReferenceValue">
@@ -344,6 +345,7 @@
       </type>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
+      <choiceFoldersAndItems>FoldersAndItems</choiceFoldersAndItems>
       <choiceParameters>
         <name>Отбор.ВидНоменклатуры</name>
         <value xsi:type="core:ReferenceValue">

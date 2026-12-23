@@ -1,7 +1,0 @@
-$kind: http-request
-url: https://api.telegram.org/bot9137195335:AAEO60qB8xojyUr8J1ze4JNqbC8D-TgeTQw/sendMessage?chat_id=-1005903982553&text=Привет!
-method: GET
-queryParams:
-  chat_id: "-1005903982553"
-  text: Привет!
-order: 2000

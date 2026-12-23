@@ -8,7 +8,7 @@
   <name>ВКМ_НоменклатураРаботыСпециалиста</name>
   <synonym>
     <key>ru</key>
-    <value>Работы специалиста (ВКМ)</value>
+    <value>Работы специалиста</value>
   </synonym>
   <type>
     <types>CatalogRef.Номенклатура</types>
@@ -16,5 +16,6 @@
   <useStandardCommands>true</useStandardCommands>
   <minValue xsi:type="core:UndefinedValue"/>
   <maxValue xsi:type="core:UndefinedValue"/>
+  <choiceFoldersAndItems>Folders</choiceFoldersAndItems>
   <dataLockControlMode>Managed</dataLockControlMode>
 </mdclass:Constant>

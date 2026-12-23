@@ -33,10 +33,10 @@
   <postInPrivilegedMode>true</postInPrivilegedMode>
   <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
   <attributes uuid="4c95c7fe-9349-43a3-9339-43f46924e924">
-    <name>Год</name>
+    <name>ВКМ_Год</name>
     <synonym>
       <key>ru</key>
-      <value>Год</value>
+      <value>ВКМ год</value>
     </synonym>
     <type>
       <types>Date</types>
