@@ -36,7 +36,7 @@
     <maxValue xsi:type="core:UndefinedValue"/>
     <fullTextSearch>Use</fullTextSearch>
   </resources>
-  <attributes uuid="e3a00a4b-420f-49af-b5cc-607f9a9866f6">
+  <attributes uuid="4214af84-b499-44b3-a81f-5c2f5a00e12b">
     <name>БазаНДФЛ</name>
     <synonym>
       <key>ru</key>
@@ -48,6 +48,24 @@
         <precision>10</precision>
         <scale>2</scale>
       </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </attributes>
+  <attributes uuid="d5d3eabc-cea9-4407-a209-538f7213bd7b">
+    <name>ВидРасчетаРегистратор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид расчета регистратор</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <types>ChartOfCalculationTypesRef.ВКМ_ДополнительныеНачисления</types>
+      <types>ChartOfCalculationTypesRef.ВКМ_ОсновныеНачисления</types>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
